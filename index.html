@@ -3,80 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Instagram</title>
-    <link rel="icon" href="https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp" sizes="192x192">
+    <title>Social Media UI Concept | Educational Demo</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="main-container">
-        <div class="left-section">
+    <aside class="education-notice" role="note" aria-label="Educational project disclaimer">
+        <strong>EDUCATIONAL PROJECT — NOT AN OFFICIAL INSTAGRAM WEBSITE</strong>
+        <p>This is an independent personal learning exercise. It is not affiliated with, endorsed by, or associated with Instagram or Meta Platforms, Inc. This static page is for educational UI-design practice only.</p>
+    </aside>
 
-            <img src="images/instalogo.png" alt="refresh" class="logo">
+    <main class="main-container">
+        <section class="left-section" aria-label="UI concept preview">
             <div class="heading">
-                <h1 id="h1">See everyday moments from 
-                    <br>your <span class="notes">close friends</span>.</h1>
+                <h1 id="h1">A social media interface<br>design <span class="notes">concept</span>.</h1>
             </div>
             <div>
-                <img src="images/img.webp" alt="" class="img">
+                <img src="images/img.webp" alt="Illustration used in this educational interface concept" class="img">
             </div>
             <hr class="horizontal-line">
-        </div>
-        <div class="vertical-line"></div>
-            <div class="right-section">
-                <p class="login-info">Log into Instagram</p>
-                <form>
-                    <div class="input-fields">
-                        <div class="full-width">
-                            <input type="text" placeholder="Mobile number,Username or email" >
-                        </div>
-                        <div class="full-width">
-                            <input type="text" placeholder="Password" >
-                        </div>
-                    </div>
-                    
-                    <div class="button-div">
-                        <button class="login-btn">Log in</button>
-                    </div>
-                    <div class="button-div">
-                        <button class="fgp-btn">Forgot password?</button>
-                    </div>
-                    <div class="button-div">
-                        <button class="facebook-btn">ⓕ Log in with Facebook</button>
-                    </div>
-                    <div class="button-div">
-                        <button class="acc-btn">Create new account</button>
-                    </div>
-                    <div class="button-div">
-                        <button class="meta-btn"> Ⓜ️ Meta</button>
-                    </div>
-                </form>
+        </section>
+
+        <div class="vertical-line" aria-hidden="true"></div>
+
+        <section class="right-section" aria-label="Static interface preview">
+            <p class="login-info">Interface preview</p>
+            <div class="demo-notice">
+                <strong>Preview only</strong>
+                <p>This demonstration is completely static. There is no login, account creation, password entry, or connection to any service.</p>
             </div>
-        </div>
-        <div class="call-todo-action sam">
-            <a href="https://www.meta.com/en-gb/about/?utm_source=about.meta.com&utm_medium=redirect">Meta</a>
-            <a href="https://about.instagram.com/">About</a>
-            <a href="https://about.instagram.com/blog/">Blog</a>
-            <a href="https://about.instagram.com/about-us/careers">Jobs</a>
-            <a href="https://help.instagram.com/">Help</a>
-            <a href="https://developers.facebook.com/docs/instagram-platform">API</a>
-            <a href="https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect">Privacy</a>
-            <a href="https://help.instagram.com/581066165581870/">Terms</a>
-            <a href="https://www.instagram.com/explore/locations/">Locations</a>
-            <a href="https://www.instagram.com/popular/">Popular</a>
-            <a href="https://www.instagram.com/web/lite/">Insatgram Lite</a>
-            <a href="https://www.meta.ai/?utm_source=foa_web_footer">Meta AI</a>
-            <a href="https://www.threads.com/">Threads</a>
-            <a href="https://www.facebook.com/help/instagram/261704639352628">Contact Uploading & Non-User</a>
-            <a href="https://www.instagram.com/accounts/meta_verified/?entrypoint=web_footer">Meta Verified</a>
-        </div>
-        <div class="language">
-            <select class="nxt">
-                <option value="English">English</option>
-                <option value="Tamil Nadu">Tamil</option>
-                <span>© 2026 Meta</span>
-            </select>
-            
-        </div>
-    </div>
+            <div class="input-fields" aria-hidden="true">
+                <div class="preview-field">Username or email (sample only)</div>
+                <div class="preview-field">Password field (disabled demo)</div>
+            </div>
+            <div class="button-div"><span class="login-btn">Demo button — inactive</span></div>
+            <div class="button-div"><span class="fgp-btn">Static UI element</span></div>
+        </section>
+    </main>
+
+    <footer class="project-footer">
+        <p>Independent educational UI-design exercise · No affiliation with Instagram or Meta.</p>
+        <p><a href="https://github.com/jithesh127">View creator's GitHub profile</a></p>
+    </footer>
 </body>
 </html>
