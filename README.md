@@ -1,30 +1,34 @@
-# Instagram-Inspired Sign-Up UI | HTML & CSS
+# Social Media UI Concept — Educational Project
 
-A static frontend recreation of a sign-up interface, developed to practise page structure, layout styling, and visual presentation.
+A small, static front-end project created to practise HTML structure and CSS layout techniques.
 
-> **Educational project only.** This is not affiliated with or endorsed by Instagram and does not provide Instagram authentication.
+> **IMPORTANT — EDUCATIONAL PROJECT ONLY.** This is an independent personal learning exercise. It is **not** the official Instagram website and is **not affiliated with, endorsed by, or associated with Instagram or Meta Platforms, Inc.** Instagram and Meta are trademarks of their respective owners. This project is not an attempt to impersonate either company.
+
+## Purpose
+
+Practise building a familiar social-media-style page layout, including typography, spacing, responsive styling, and reusable visual elements.
 
 ## Technologies
-**HTML5 · CSS3**
 
-## Interface Highlights
-- Sign-up form layout with name, email/mobile, and password fields.
-- Flexbox-based page layout.
-- CSS styling for spacing, typography, colors, and alignment.
-- Login and sign-up navigation elements.
+- HTML5
+- CSS3
 
-## Development Focus
-- Organizing page content with semantic HTML.
-- Using CSS layout techniques to position interface elements.
-- Building a consistent visual structure for a familiar sign-up experience.
+## Safety and functionality
 
-## Run Locally
+- Static front-end demonstration only.
+- No login or account creation functionality.
+- No working credential fields or form submission.
+- Does not collect, transmit, or store personal information.
+- Does not connect to Instagram, Meta, or any third-party account service.
+
+**Do not enter personal information on this demo.** The page contains only non-interactive visual placeholders.
+
+## Run locally
+
 1. Clone or download this repository.
-2. Open the project folder.
-3. Open the HTML entry page in a web browser.
+2. Open `index.html` in a browser.
+3. Resize the browser window to view the responsive layout.
 
-## Scope & Limitations
-This is a static frontend exercise. It does not connect to Instagram, process credentials, or create user accounts.
+## Author
 
----
-Created by **Jithesh D** · [GitHub Profile](https://github.com/jithesh127)
+Created as a personal educational exercise by [Jithesh D](https://github.com/jithesh127).
